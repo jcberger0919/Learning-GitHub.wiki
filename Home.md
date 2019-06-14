@@ -8,6 +8,16 @@ In order to practice the steps to writing an effective thesis statement, you nee
 
 ###  Steps
 Please follow the steps below one at a time while writing your thesis statement. 
-1.  
 
+1. Observe and take notes on your subject
+* With any document or writing, you want to first scrutinize it to familiarize yourself with the topic 
+* Example: you plan to write a film review of the American classic, _The Wizard of Oz. You might observe and take note of:
+* The beginning of the film (set in Kansas) being in black and white compared to the rest of the film (set in Oz) being in multi-color. 
+* What the musical numbers say about the characters and storylines and how the music compares to the spoken dialogues 
+
+2. Ask open-ended questions about your subject
+* With writing, you want to investigate and inquire to ensure and strengthen your understanding. Observations familiarize yourself with the subject. Questions educate yourself on the subject. 
+* Avoid "yes or no" questions, and instead ask open-ended questions--questions that can't be answered with a "yes" or "no." These questions require you to seriously contemplate about your subject, and therefore, will push you to write with thoroughness, precision, and expertise.
+* Example: you might ask the following questions regarding _The Wizard of Oz:_
+* 
 
