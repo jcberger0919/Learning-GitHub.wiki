@@ -49,5 +49,7 @@ Please follow the steps below one at a time while writing your thesis statement.
 
 5. Craft your answer into a thesis statement
 * Your thesis statement essentially is the answer to your question. Hence, why we ask open-ended questions, so our thesis statements are more than a simple "yes" or "no." 
+* Once you have your answer, phrase it so it encompasses your entire document/piece of writing. 
+* _Everything_ in your writing needs to pertain to the thesis statement. So think of _how_ you answered your question (your research) and include that in your thesis statement as well. 
+* Example: you chose the question, "what do the lyrics of _Somewhere over the Rainbow_ mean? In what ways, if at all, do the song's lyrics incite a feeling of hope?" for your review on _The Wizard of Oz._ Your thesis might look like: 
 * 
-  
