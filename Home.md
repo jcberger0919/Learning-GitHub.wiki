@@ -49,7 +49,16 @@ Please follow the steps below one at a time while writing your thesis statement.
 
 5. Craft your answer into a thesis statement
 * Your thesis statement essentially is the answer to your question. Hence, why we ask open-ended questions, so our thesis statements are more than a simple "yes" or "no." 
-* Once you have your answer, phrase it so it encompasses your entire document/piece of writing. 
-* _Everything_ in your writing needs to pertain to the thesis statement. So think of _how_ you answered your question (your research) and include that in your thesis statement as well. 
+* Once you have your answer, phrase it so it encompasses your entire document/piece of writing, because everything in your writing needs to pertain back to that thesis statement. 
 * Example: you chose the question, "what do the lyrics of _Somewhere over the Rainbow_ mean? In what ways, if at all, do the song's lyrics incite a feeling of hope?" for your review on _The Wizard of Oz._ Your thesis might look like: 
-* 
+* _Somewhere over the Rainbow_ remains an enduring classic because it captures the universal feeling of discontent, while simultaneously conveying the equally universal hope that a happier place--no matter how distant it seems--is attainable as long as one continues to persistently dream. 
+* Now you can constantly return to this thesis statement including if you did any research on the song's origin and composition. 
+* Now you practice. Take the answer to your question and craft it into a thesis statement. 
+
+# Summary
+A clear thesis statement demonstrates your understanding of the subject and communicates the main point of your writing. Following and practicing these five steps makes it easier for you to write and easier for your readers to understand your writing. 
+
+# Resources 
+* For help with your research, you can visit the free search engine, Google Scholar: https://scholar.google.com/
+* If you plan to continue to research intensively, consider getting a membership at a local university library where you will have access to their databases and collections 
+* For more help on writing thesis statements, The University of North Carolina at Chapel Hill's Writing Center has free resources and information on thesis statements: https://writingcenter.unc.edu/tips-and-tools/thesis-statements/
