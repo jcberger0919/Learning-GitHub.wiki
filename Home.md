@@ -12,7 +12,7 @@ Please follow the steps below one at a time while writing your thesis statement.
 1. Observe and take notes on your subject
 * With any writing, you want to first scrutinize your subject to familiarize yourself with the it.
 * Observing your subject entails taking notes, and reading/approaching your subject multiple times, each with specific, and often different, goals.  
-* Example: you plan to write a film review of the American classic, _The Wizard of Oz._You might observe and take note of:
+* Example: you plan to write a film review of the American classic, _The Wizard of Oz_.You might observe and take note of:
 * The beginning of the film (set in Kansas) being in black and white compared to the rest of the film (set in Oz) being in multi-color. 
 * What the musical numbers say about the characters and storylines and how the music compares to the spoken dialogues. 
 * To take these notes, you would have to watch the film multiple times, always with specific goals in mind. 
