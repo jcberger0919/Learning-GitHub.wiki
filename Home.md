@@ -6,17 +6,20 @@ With this user guide, you will learn how to write an effective thesis statement 
 # Getting Started
 In order to practice the steps to writing an effective thesis statement, you need to have a subject or project. If you do not have or would not like to use a current subject/project for work or school, you may create a project for this guide's purposes. Know that any type of documentation or piece of writing can benefit from a thesis statement. You can even write a thesis statement for a text message you send!
 
-# Steps
-Please follow the steps below one at a time while writing your thesis statement. 
+# Steps to write a thesis statement
+_Add brief summary of the steps._
 
-1. Observe and take notes on your subject
-   * With any writing, you want to first scrutinize your subject to familiarize yourself with the it.
-   * Observing your subject entails taking notes, and reading/approaching your subject multiple times, each with specific, and often different, goals.  
-   * Example: you plan to write a film review of the American classic, _The Wizard of Oz_.You might observe and take note of:
-   * The beginning of the film (set in Kansas) being in black and white compared to the rest of the film (set in Oz) being in multi-color. 
-   * What the musical numbers say about the characters and storylines and how the music compares to the spoken dialogues. 
-   * To take these notes, you would have to watch the film multiple times, always with specific goals in mind. 
-   * Now you practice. Observe and take notes on your subject. 
+## Step 1: Observe and take notes on your subject
+Start by researching and observing the subject. Observing your subject involves reviewing your subject multiple times, each time with specific, and often different, goals. While you review, take notes of your observations, thoughts, and questions.
+
+For example, you plan to write a film review of the American classic, _The Wizard of Oz_. You might watch the film and take note of:
+* The setting, first in Kansas and then in Oz
+* The use of color contrasted against black and white
+* The musical numbers and who sings what songs
+
+To take these notes, you need to watch the film multiple times, perhaps rewinding and replaying certain parts with your specific goals and questions in mind. 
+
+Now you practice. Observe and take notes on your subject. 
 
 2. Ask open-ended questions about your subject
 * With writing, you want to investigate and inquire to ensure and strengthen your understanding. Observations familiarize yourself with the subject. Questions educate yourself on the subject. 
