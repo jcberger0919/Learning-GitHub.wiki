@@ -33,13 +33,17 @@ In order to ask these questions, you will have had to study and observe the film
 Now you practice. Ask open ended questions on your subject. 
 
 ## Step 3: Select one question 
-* After you have completed your list of questions, select one to focus on.
-* Consider your audience as you select your question. The question you choose to focus on will dictate the direction of your writing, and your writing will be read by a certain group of people (your audience). 
-* When considering your audience, ask yourself these questions:
-* Who is my audience? How familiar are they with my subject? What do they want/need to learn about my subject through my writing? What interests or engages them about this subject? Preferably, you can find a question that interests and engages you while primarily considering your audience. 
-* Notice that you have had to ask a lot of questions. Good writing comes down to strong inquiry and willingness to investigate. 
-* Example: when considering your audience for _The Wizard of Oz_ review, you might ask:
-* Where will this piece be published? My personal blog/social media profile? A blog for various film reviewers? A journal/newspaper? Determining where the piece is published, helps determine the audience because it indicates their familiarity and interest with the film. 
+After you have completed your list of questions, select one to focus on. Consider your audience as you select your question. The question you choose will dictate the direction of your writing, and your writing will be read by a certain group of people (your audience). 
+
+When considering your audience, ask yourself these questions:
+* Who is my audience?
+* How familiar are they with my subject? 
+* What do they need to learn about my subject through my writing?
+* Where will my writing be published, or where will it be read?
+  
+Notice that you have had to ask a lot of questions. Good writing comes down to strong inquiry and willingness to investigate. When considering your audience for _The Wizard of Oz_ review, you might ask:
+
+* Where will this piece be published? As a blog post or a published film review?
 * Do I want to encourage my audience to watch the film? Or to consider cinema's influence on its viewers? 
 * Does my audience want to gain a new perspective of the film or classic American films in general? 
 * Now you practice: consider your audience and select one question to focus on for your writing. 
