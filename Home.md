@@ -21,15 +21,18 @@ To take these notes, you need to watch the film multiple times, perhaps rewindin
 
 Now you practice. Observe and take notes on your subject. 
 
-2. Ask open-ended questions about your subject
-* With writing, you want to investigate and inquire to ensure and strengthen your understanding. Observations familiarize yourself with the subject. Questions educate yourself on the subject. 
-* Avoid "yes or no" questions, and instead ask open-ended questions--questions that can't be answered with a "yes" or "no." Open-ended questions require you to seriously contemplate about your subject, and therefore, will push you to write with thoroughness, precision, and expertise.
-* Example: you might ask the following questions regarding _The Wizard of Oz:_
-* Given the endurance of the film's success, how is it relatable to so many generations? If the film touches on an American sentiment or shared American experiences, how does it accomplish these tasks? 
-* What do the lyrics of _Somewhere over the Rainbow_ mean? In what ways, if at all, do the song's lyrics incite a feeling of hope? 
-* Now you practice. Ask open ended questions on your subject. 
+## Step 2: Ask open-ended questions about your subject
+Investigate and inquire on your subject to strengthen your understanding of it. Observations familiarize yourself with the subject. Questions educate yourself on the subject. Avoid "yes or no" questions, and instead ask open-ended questions--questions that can't be answered with a "yes" or "no." Open-ended questions require you to seriously contemplate about your subject, and therefore, will push you to write with thoroughness, precision, and expertise.
 
-3. Select one question 
+For example, you might ask the following questions regarding _The Wizard of Oz:_
+* How does the film touch on shared American experiences and become relatable to so many generations?
+* What do the lyrics of _Somewhere over the Rainbow_ mean? 
+
+In order to ask these questions, you will have had to study and observe the film first. 
+
+Now you practice. Ask open ended questions on your subject. 
+
+## Step 3: Select one question 
 * After you have completed your list of questions, select one to focus on.
 * Consider your audience as you select your question. The question you choose to focus on will dictate the direction of your writing, and your writing will be read by a certain group of people (your audience). 
 * When considering your audience, ask yourself these questions:
