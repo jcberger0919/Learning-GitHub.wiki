@@ -58,7 +58,7 @@ Here are ways to research in order to answer the questions on your subject:
 
 Now you practice. Answer your selected question, using some type of research. 
 
-5. Craft your answer into a thesis statement
+## 5. Craft your answer into a thesis statement
 Your thesis statement essentially is the answer to your question. Hence, why we ask open-ended questions, so our thesis statements are more than a simple "yes" or "no." Once you have your answer, phrase it so it encompasses your entire piece of writing, because everything in your writing needs to pertain back to that thesis statement. 
 
 Example: you chose the question, "what do the lyrics of _Somewhere over the Rainbow_ mean?" for your review on _The Wizard of Oz._ Your thesis might look like: 
