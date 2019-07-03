@@ -33,33 +33,33 @@ In order to ask these questions, you will have had to study and observe the film
 Now you practice. Ask open ended questions on your subject. 
 
 ## Step 3: Select one question 
-After you have completed your list of questions, select one to focus on. Consider your audience as you select your question. The question you choose will dictate the direction of your writing, and your writing will be read by a certain group of people (your audience). 
+Select one to focus on after you have completed your list of questions. Consider your audience as you select your question. The question you choose will dictate the direction of your writing, and your writing will be read by a certain group of people (your audience). 
 
 When considering your audience, ask yourself these questions:
 * Who is my audience?
 * How familiar are they with my subject? 
 * What do they need to learn about my subject through my writing?
-* Where will my writing be published, or where will it be read?
   
-Notice that you have had to ask a lot of questions. Good writing comes down to strong inquiry and willingness to investigate. When considering your audience for _The Wizard of Oz_ review, you might ask:
+Notice that you have had to ask a lot of questions. Good writing comes down to strong inquiry and willingness to investigate. When considering your audience for. 
 
-* Where will this piece be published? As a blog post or a published film review?
-* Do I want to encourage my audience to watch the film? Or to consider cinema's influence on its viewers? 
-* Does my audience want to gain a new perspective of the film or classic American films in general? 
-* Now you practice: consider your audience and select one question to focus on for your writing. 
+Now you practice: consider your audience and select one question to focus on for your writing. 
  
-4. Answer your question
-* Answer the questions you asked regarding your subject
-* This step often requires some sort of research or further study of your subject 
-* Example: here are possible ways to answer the questions asked on _The Wizard of Oz_ in Step 2:
-* You can research the relationship between cinema and American culture and reference studies on the creation and lyrics of _Somewhere over the Rainbow_ 
-* Here are ways to research in order to answer the questions on your subject:
-* Consult with subject matter experts (SMEs) on your subject. Find and study previous projects with similar subjects and topics. Collaborate and brainstorm with your colleagues or peers.  
-* Now you practice. Answer your selected question, using whatever means you think work best. 
+## Step 4: Answer your question
+Answer the questions you asked regarding your subject. This step often requires some sort of research or further study of your subject 
+
+For example: here are possible ways to answer the questions asked on _The Wizard of Oz_ in Step 2:
+* Research the relationship between cinema and American culture.
+* Reference studies on the creation and lyrics of _Somewhere over the Rainbow._ 
+
+Here are ways to research in order to answer the questions on your subject:
+* Conduct research using your library's resources and databases.  
+* Find and study previous projects with similar subjects and topics. 
+* Collaborate and brainstorm with your colleagues or peers.  
+
+Now you practice. Answer your selected question, using whatever some type of research. 
 
 5. Craft your answer into a thesis statement
-* Your thesis statement essentially is the answer to your question. Hence, why we ask open-ended questions, so our thesis statements are more than a simple "yes" or "no." 
-* Once you have your answer, phrase it so it encompasses your entire document/piece of writing, because everything in your writing needs to pertain back to that thesis statement. 
+Your thesis statement essentially is the answer to your question. Hence, why we ask open-ended questions, so our thesis statements are more than a simple "yes" or "no." Once you have your answer, phrase it so it encompasses your entire document/piece of writing, because everything in your writing needs to pertain back to that thesis statement. 
 * Example: you chose the question, "what do the lyrics of _Somewhere over the Rainbow_ mean? In what ways, if at all, do the song's lyrics incite a feeling of hope?" for your review on _The Wizard of Oz._ Your thesis might look like: 
 * _Somewhere over the Rainbow_ remains an enduring classic because it captures the universal feeling of discontent, while simultaneously conveying the equally universal hope that a happier place--no matter how distant it seems--is attainable as long as one continues to persistently dream. 
 * Now you can constantly return to this thesis statement including if you did any research on the song's origin and composition. 
