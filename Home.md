@@ -1,10 +1,10 @@
 # Writing an Effective Thesis Statement 
 
 # Concept
-This guide is targeted towards students (any level) who wants additional support in writing a thesis statements for their individual writing projects. This guide consists of 5 steps to help you write a clear and effective thesis statement.
+This guide is targeted towards students (any level) who want additional support in writing a thesis statements for their individual writing projects. This guide consists of 5 steps to help you write a clear and effective thesis statement.
 
 # Getting Started
-In order to practice the steps to writing an effective thesis statement, you need to have a subject for an upcoming project. If you do not have or would not like to use a current project for school, you may create a subject for this guide's purposes. 
+In order to practice the steps to writing an effective thesis statement, you need to have a subject for an upcoming project. If you do not have or would not like to use a current project for school, you may create one for this guide's purposes. 
 
 # Steps to write a thesis statement
 These 5 steps will help you through the process of creating, preparing, and writing an effective thesis statement. All you need is a subject to practice on. Examples are provided for each step to aid you throughout your writing. 
@@ -33,14 +33,14 @@ In order to ask these questions, you will have had to study and observe the film
 Now you practice. Ask open ended questions on your subject. 
 
 ## Step 3: Select one question 
-Select one to focus on after you have completed your list of questions. Consider your audience as you select your question. The question you choose will dictate the direction of your writing, and your writing will be read by a certain group of people (your audience). 
+Select one question to focus on after you have completed your list of questions. Consider your audience as you select your question. The question you choose will dictate the direction of your writing, and your writing will be read by a certain group of people (your audience). 
 
 Example, when considering your audience, ask yourself these questions:
 * Who is my audience?
 * How familiar are they with my subject? 
 * What do they need to learn about my subject through my writing?
   
-Notice that you have had to ask a lot of questions. Good writing comes down to strong inquiry and willingness to investigate. When considering your audience for. 
+Notice that you have had to ask a lot of questions. Good writing comes down to strong inquiry and willingness to investigate. 
 
 Now you practice: consider your audience and select one question to focus on for your writing. 
  
