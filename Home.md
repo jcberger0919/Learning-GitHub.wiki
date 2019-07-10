@@ -4,7 +4,7 @@
 This guide is for students (any level) who want additional support in writing a thesis statements for their individual writing projects. This guide consists of 5 steps to help you write a clear and effective thesis statement.
 
 # Getting Started
-In order to practice the steps to writing an effective thesis statement, you need to have a subject for an upcoming project. If you do not have a current project for school, you may create one for this guide's purposes. 
+In order to practice the steps to writing an effective thesis statement, you need to have a subject for an upcoming project. If you do not have a current project, you may create one for this guide's purposes. 
 
 # Steps to write a thesis statement
 These 5 steps will help you create, prepare, and write an effective thesis statement. All you need is a subject to practice on. Examples are provided for each step to aid you throughout your writing. 
