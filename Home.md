@@ -45,7 +45,7 @@ Notice you have to ask a lot of questions. Good writing comes down to strong inq
 Now you practice. Select one question while considering your audience. 
  
 ## Step 4: Answer your question
-Answer your questions. This step often requires some research or further study on your subject. 
+Answer your question. This step often requires some research or further study on your subject. 
 
 Example: Here are possible ways to answer the questions for _The Wizard of Oz_ from Step 2. 
 * Research the relationship between cinema and American culture.
@@ -61,7 +61,7 @@ Now you practice. Answer your selected question, using some type of research.
 ## Step 5: Craft your answer into a thesis statement
 Write your thesis statement which essentially is the answer to your question. Hence, we ask open-ended questions, so our thesis statements include more than a simple "yes" or "no." Once you have your answer, phrase it so it encompasses your entire piece of writing, because everything in your writing needs to pertain back to that thesis statement. 
 
-Example: Yu chose the question, "what do the lyrics of _Somewhere over the Rainbow_ mean?" for your review on _The Wizard of Oz._ Your thesis might look like: 
+Example: You chose the question, "what do the lyrics of _Somewhere over the Rainbow_ mean?" for your review on _The Wizard of Oz._ Your thesis might look like: 
 >_Somewhere over the Rainbow_ remains an enduring classic because it captures the universal feeling of discontent, while simultaneously conveying the equally universal hope that a happier place--no matter how distant it seems--is attainable as long as one continues to persistently dream. 
 
 This thesis statement answers your question and can sustain an entire research project. 
